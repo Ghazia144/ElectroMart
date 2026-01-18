@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.slick-slide {
+  padding: 0 12px; /* Adjust 12px to your desired gap */
+  box-sizing: border-box;
+}
+.home-cont{
+  height: 180vh;
+}
